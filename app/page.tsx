@@ -83,7 +83,9 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-0 border border-[#F0EDE8]/10">
-            <div className="p-10 border-b md:border-b-0 md:border-r border-[#F0EDE8]/10 group hover:bg-[#F0EDE8]/[0.02] transition-colors">
+            {/* Pillar 1 — blue accent */}
+            <div className="p-10 border-b md:border-b-0 md:border-r border-[#F0EDE8]/10 group hover:bg-[#0B1F3A]/40 transition-colors relative overflow-hidden">
+              <div className="absolute top-0 left-0 right-0 h-1 bg-[#1B4B8A]" />
               <div className="text-gold font-bebas text-6xl mb-6 opacity-20 group-hover:opacity-40 transition-opacity">
                 01
               </div>
@@ -92,12 +94,14 @@ export default function Home() {
               </h3>
               <p className="font-inter text-[#F0EDE8]/60 leading-relaxed">
                 New construction home tour content for social media that builds
-                your brand and attracts buyers organically — without spending on
-                ads.
+                your brand, attracts buyers organically, and supplements your
+                lead flow with targeted ads.
               </p>
             </div>
 
-            <div className="p-10 border-b md:border-b-0 md:border-r border-[#F0EDE8]/10 group hover:bg-[#F0EDE8]/[0.02] transition-colors">
+            {/* Pillar 2 — gold accent */}
+            <div className="p-10 border-b md:border-b-0 md:border-r border-[#F0EDE8]/10 group hover:bg-[#2A1F00]/40 transition-colors relative overflow-hidden">
+              <div className="absolute top-0 left-0 right-0 h-1 bg-gold" />
               <div className="text-gold font-bebas text-6xl mb-6 opacity-20 group-hover:opacity-40 transition-opacity">
                 02
               </div>
@@ -105,13 +109,15 @@ export default function Home() {
                 New Build Expertise
               </h3>
               <p className="font-inter text-[#F0EDE8]/60 leading-relaxed">
-                Become the go-to new construction expert in your market —
-                builders, incentives, timelines, and contracts. Own your niche
+                Become the go-to new construction expert in your market.
+                Builders, incentives, timelines, and contracts. Own your niche
                 completely.
               </p>
             </div>
 
-            <div className="p-10 group hover:bg-[#F0EDE8]/[0.02] transition-colors">
+            {/* Pillar 3 — blue accent */}
+            <div className="p-10 group hover:bg-[#0B1F3A]/40 transition-colors relative overflow-hidden">
+              <div className="absolute top-0 left-0 right-0 h-1 bg-[#1B4B8A]" />
               <div className="text-gold font-bebas text-6xl mb-6 opacity-20 group-hover:opacity-40 transition-opacity">
                 03
               </div>
@@ -128,12 +134,12 @@ export default function Home() {
       </section>
 
       {/* ─── WHO THIS IS FOR ─── */}
-      <section className="py-24 px-6 md:px-12 border-b border-[#F0EDE8]/5">
+      <section className="py-24 px-6 md:px-12 border-b border-[#F0EDE8]/5 bg-[#0B1F3A]/20">
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
           <div>
             <div className="inline-flex items-center gap-3 mb-4">
-              <div className="w-8 h-px bg-gold" />
-              <span className="font-inter text-xs uppercase tracking-[0.25em] text-gold">
+              <div className="w-8 h-px bg-[#4A90D9]" />
+              <span className="font-inter text-xs uppercase tracking-[0.25em] text-[#4A90D9]">
                 Ideal Partner Profile
               </span>
             </div>
@@ -142,12 +148,12 @@ export default function Home() {
             </h2>
             <p className="font-inter text-[#F0EDE8]/60 leading-relaxed">
               We&apos;re not looking for everyone. We&apos;re looking for the
-              right ones — operators who are serious about building something
+              right ones. Operators who are serious about building something
               that lasts.
             </p>
           </div>
 
-          <div className="space-y-0 border border-[#F0EDE8]/10">
+          <div className="space-y-0 border border-[#1B4B8A]/40">
             {[
               {
                 num: "01",
@@ -168,9 +174,9 @@ export default function Home() {
             ].map((item) => (
               <div
                 key={item.num}
-                className="flex items-start gap-6 px-8 py-6 border-b border-[#F0EDE8]/10 last:border-b-0 hover:bg-[#F0EDE8]/[0.02] transition-colors group"
+                className="flex items-start gap-6 px-8 py-6 border-b border-[#1B4B8A]/30 last:border-b-0 hover:bg-[#1B4B8A]/10 transition-colors group"
               >
-                <span className="font-bebas text-gold text-sm opacity-40 group-hover:opacity-70 transition-opacity pt-0.5 shrink-0">
+                <span className="font-bebas text-[#4A90D9] text-sm opacity-60 group-hover:opacity-100 transition-opacity pt-0.5 shrink-0">
                   {item.num}
                 </span>
                 <p className="font-inter text-[#F0EDE8]/80 leading-relaxed">
@@ -203,33 +209,47 @@ export default function Home() {
               {
                 title: "Playbooks & SOPs",
                 desc: "Access to new construction playbooks and standard operating procedures built for scale.",
+                accent: "blue",
               },
               {
                 title: "Content Strategy",
-                desc: "Social media frameworks and content systems proven to attract new build buyers organically.",
+                desc: "Social media frameworks and content systems proven to attract new build buyers and grow your pipeline.",
+                accent: "gold",
               },
               {
                 title: "Team Automation",
                 desc: "Systems and automation infrastructure so your team runs without you in every deal.",
+                accent: "blue",
               },
               {
                 title: "National Network",
                 desc: "A curated network of non-competing team leader partners across the country sharing intel.",
+                accent: "gold",
               },
               {
                 title: "Founding Team Access",
                 desc: "Direct support, strategy sessions, and accountability from the New Build USA founding team.",
+                accent: "blue",
               },
               {
                 title: "Market Exclusivity",
-                desc: "Partner programs are market-specific. We don't flood a city — we go deep with the right leader.",
+                desc: "Partner programs are market-specific. We don't flood a city. We go deep with the right leader.",
+                accent: "gold",
               },
             ].map((item) => (
               <div
                 key={item.title}
-                className="bg-[#111111] p-10 hover:bg-[#161616] transition-colors group"
+                className={`bg-[#111111] p-10 transition-colors group ${
+                  item.accent === "blue"
+                    ? "hover:bg-[#0B1F3A]/50"
+                    : "hover:bg-[#161616]"
+                }`}
               >
-                <div className="w-8 h-px bg-gold mb-6 group-hover:w-12 transition-all duration-300" />
+                <div
+                  className={`w-8 h-px mb-6 group-hover:w-12 transition-all duration-300 ${
+                    item.accent === "blue" ? "bg-[#1B4B8A]" : "bg-gold"
+                  }`}
+                />
                 <h3 className="font-bebas text-2xl text-[#F0EDE8] mb-3 tracking-wide">
                   {item.title}
                 </h3>
@@ -269,7 +289,7 @@ export default function Home() {
       </section>
 
       {/* ─── FOOTER ─── */}
-      <footer className="border-t border-[#F0EDE8]/10 px-6 md:px-12 py-12">
+      <footer className="border-t border-[#1B4B8A]/30 bg-[#0B1F3A]/20 px-6 md:px-12 py-12">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
           <div>
             <span className="font-bebas text-2xl tracking-widest text-[#F0EDE8] block mb-1">
