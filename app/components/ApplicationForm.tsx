@@ -57,7 +57,7 @@ export default function ApplicationForm() {
   if (submitted) {
     return (
       <div className="text-center py-16 px-6">
-        <div className="inline-block border border-gold px-2 py-1 text-gold text-xs font-inter uppercase tracking-widest mb-6">
+        <div className="inline-block border border-[#8B2D14] px-2 py-1 text-[#D4C9B5] text-xs font-inter uppercase tracking-widest mb-6">
           Received
         </div>
         <h3 className="font-bebas text-4xl md:text-5xl text-off-white mb-4">
@@ -85,7 +85,7 @@ export default function ApplicationForm() {
             value={form.name}
             onChange={handleChange}
             placeholder="Jane Smith"
-            className="w-full bg-[#141414] border border-[#F0EDE8]/10 text-[#F0EDE8] px-4 py-3 focus:outline-none focus:border-gold transition-colors font-inter placeholder:text-[#F0EDE8]/20"
+            className="w-full bg-[#141414] border border-[#F0EDE8]/10 text-[#F0EDE8] px-4 py-3 focus:outline-none focus:border-[#8B2D14] transition-colors font-inter placeholder:text-[#F0EDE8]/20"
           />
         </div>
         <div>
@@ -99,7 +99,7 @@ export default function ApplicationForm() {
             value={form.email}
             onChange={handleChange}
             placeholder="jane@yourbrokerage.com"
-            className="w-full bg-[#141414] border border-[#F0EDE8]/10 text-[#F0EDE8] px-4 py-3 focus:outline-none focus:border-gold transition-colors font-inter placeholder:text-[#F0EDE8]/20"
+            className="w-full bg-[#141414] border border-[#F0EDE8]/10 text-[#F0EDE8] px-4 py-3 focus:outline-none focus:border-[#8B2D14] transition-colors font-inter placeholder:text-[#F0EDE8]/20"
           />
         </div>
       </div>
@@ -116,7 +116,7 @@ export default function ApplicationForm() {
             value={form.market}
             onChange={handleChange}
             placeholder="Phoenix, AZ"
-            className="w-full bg-[#141414] border border-[#F0EDE8]/10 text-[#F0EDE8] px-4 py-3 focus:outline-none focus:border-gold transition-colors font-inter placeholder:text-[#F0EDE8]/20"
+            className="w-full bg-[#141414] border border-[#F0EDE8]/10 text-[#F0EDE8] px-4 py-3 focus:outline-none focus:border-[#8B2D14] transition-colors font-inter placeholder:text-[#F0EDE8]/20"
           />
         </div>
         <div>
@@ -128,7 +128,7 @@ export default function ApplicationForm() {
             required
             value={form.team_size}
             onChange={handleChange}
-            className="w-full bg-[#141414] border border-[#F0EDE8]/10 text-[#F0EDE8] px-4 py-3 focus:outline-none focus:border-gold transition-colors font-inter appearance-none cursor-pointer"
+            className="w-full bg-[#141414] border border-[#F0EDE8]/10 text-[#F0EDE8] px-4 py-3 focus:outline-none focus:border-[#8B2D14] transition-colors font-inter appearance-none cursor-pointer"
           >
             <option value="" disabled>
               Select team size
@@ -152,7 +152,7 @@ export default function ApplicationForm() {
           onChange={handleChange}
           rows={5}
           placeholder="Tell us about your market, your goals, and why new construction..."
-          className="w-full bg-[#141414] border border-[#F0EDE8]/10 text-[#F0EDE8] px-4 py-3 focus:outline-none focus:border-gold transition-colors font-inter resize-none placeholder:text-[#F0EDE8]/20"
+          className="w-full bg-[#141414] border border-[#F0EDE8]/10 text-[#F0EDE8] px-4 py-3 focus:outline-none focus:border-[#8B2D14] transition-colors font-inter resize-none placeholder:text-[#F0EDE8]/20"
         />
       </div>
 
@@ -163,7 +163,7 @@ export default function ApplicationForm() {
       <button
         type="submit"
         disabled={loading}
-        className="w-full bg-gold text-[#0D0D0D] font-bebas text-xl tracking-widest py-4 hover:bg-gold-light transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+        className="w-full bg-[#8B2D14] text-[#F0EDE8] font-bebas text-xl tracking-widest py-4 hover:bg-[#A8351A] transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
       >
         {loading ? "Submitting..." : "Submit My Application"}
       </button>

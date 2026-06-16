@@ -9,10 +9,14 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        gold: "#C9A84C",
-        "gold-light": "#D4B86A",
+        red: "#8B2D14",
+        "red-light": "#A8351A",
+        cream: "#D4C9B5",
         "off-white": "#F0EDE8",
         "near-black": "#0D0D0D",
+        // keep gold aliases pointing to red for any leftover references
+        gold: "#8B2D14",
+        "gold-light": "#A8351A",
       },
       fontFamily: {
         bebas: ["var(--font-bebas)", "sans-serif"],
